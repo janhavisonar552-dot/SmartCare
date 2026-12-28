@@ -1,0 +1,29 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+.env
+.env.local
+node_modules/
+dist/
+
+.npm-cache/
+
+# Firebase Admin credentials
+
+# Firebase Admin credentials
+smartcare-firebase-admin.json
+
+# Backup files
+*.backup
+server.ts.before-*
+server.ts.clean-checkpoint
+server.ts.damaged-backup*
+server.ts.recovered-*
+server.ts.recovery-base
+server/db-before-*
